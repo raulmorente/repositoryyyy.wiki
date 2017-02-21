@@ -1,2 +1,2 @@
 pizza
-Goto [HOme](https://github.com/raulmorente/repositoryyyy/wiki/Home/)
+Goto [Home](https://github.com/raulmorente/repositoryyyy/wiki/Home/)
